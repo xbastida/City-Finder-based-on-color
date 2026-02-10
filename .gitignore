@@ -1,2 +1,3 @@
-.venv
+.venv/
 __pycache__
+city_to_color/satellite_images_no_adapt.zip/
