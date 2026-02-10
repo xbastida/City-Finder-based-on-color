@@ -1,0 +1,7 @@
+Palette for Boston
+==============================
+Warm      : #6a624e  (RGB: 106, 98, 78)
+Cool      : #595e51  (RGB: 89, 94, 81)
+Nature    : #464f40  (RGB: 70, 79, 64)
+Bright    : #e4e4d9  (RGB: 228, 228, 217)
+Neutral   : #50574a  (RGB: 80, 87, 74)

@@ -1,0 +1,7 @@
+Palette for Dubai
+==============================
+Warm      : #9e9378  (RGB: 158, 147, 120)
+Cool      : #293537  (RGB: 41, 53, 55)
+Nature    : #4a5344  (RGB: 74, 83, 68)
+Bright    : #e1d5b8  (RGB: 225, 213, 184)
+Neutral   : #43493f  (RGB: 67, 73, 63)

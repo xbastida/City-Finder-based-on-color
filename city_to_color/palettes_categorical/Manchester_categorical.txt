@@ -1,0 +1,7 @@
+Palette for Manchester
+==============================
+Warm      : #796e58  (RGB: 121, 110, 88)
+Cool      : #535d4b  (RGB: 83, 93, 75)
+Nature    : #4b5644  (RGB: 75, 86, 68)
+Bright    : #dfdfd0  (RGB: 223, 223, 208)
+Neutral   : #4e5847  (RGB: 78, 88, 71)

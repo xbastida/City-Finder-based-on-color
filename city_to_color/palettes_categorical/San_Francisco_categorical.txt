@@ -1,0 +1,7 @@
+Palette for San_Francisco
+==============================
+Warm      : #8a7f66  (RGB: 138, 127, 102)
+Cool      : #848c7c  (RGB: 132, 140, 124)
+Nature    : #6a7462  (RGB: 106, 116, 98)
+Bright    : #dde0d3  (RGB: 221, 224, 211)
+Neutral   : #81897a  (RGB: 129, 137, 122)

@@ -1,0 +1,7 @@
+Palette for Kigali
+==============================
+Warm      : #81745b  (RGB: 129, 116, 91)
+Cool      : #6d6a51  (RGB: 109, 106, 81)
+Nature    : #4e5940  (RGB: 78, 89, 64)
+Bright    : #6d6a51  (RGB: 109, 106, 81)
+Neutral   : #515840  (RGB: 81, 88, 64)

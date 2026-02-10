@@ -1,0 +1,7 @@
+Palette for Istanbul
+==============================
+Warm      : #6b5f4c  (RGB: 107, 95, 76)
+Cool      : #081315  (RGB: 8, 19, 21)
+Nature    : #52614c  (RGB: 82, 97, 76)
+Bright    : #dad8c6  (RGB: 218, 216, 198)
+Neutral   : #2b3629  (RGB: 43, 54, 41)

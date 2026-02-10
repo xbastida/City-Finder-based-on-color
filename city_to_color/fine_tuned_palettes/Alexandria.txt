@@ -1,0 +1,7 @@
+City: Alexandria
+==============================
+warm    #92886e  Qaitbay Sandstone — Weathered warm stone colors from the citadel protecting the harbor.
+cold    #5a6350  Mediterranean Depth — A muted, slate-like blue-green from the sea wall and harbor waters.
+nature  #4b5640  Montaza Palm — Dark, shadowed greens from the royal gardens of Montaza Palace.
+bright  #e0d8c0  Bibliotheca Stone — The bright, sun-bleached granite of the modern library facade.
+neutral #444d3c  Roman Theatre Ruin — Ancient, shadowed grey-browns from the Kom El Deka ruins.

@@ -1,0 +1,7 @@
+Palette for Lagos
+==============================
+Warm      : #887f66  (RGB: 136, 127, 102)
+Cool      : #5b644d  (RGB: 91, 100, 77)
+Nature    : #4a5841  (RGB: 74, 88, 65)
+Bright    : #5b644d  (RGB: 91, 100, 77)
+Neutral   : #42513b  (RGB: 66, 81, 59)

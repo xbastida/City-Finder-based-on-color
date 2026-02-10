@@ -1,0 +1,7 @@
+Palette for Accra
+==============================
+Warm      : #897e61  (RGB: 137, 126, 97)
+Cool      : #757559  (RGB: 117, 117, 89)
+Nature    : #5a6548  (RGB: 90, 101, 72)
+Bright    : #e4dec6  (RGB: 228, 222, 198)
+Neutral   : #505a3e  (RGB: 80, 90, 62)

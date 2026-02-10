@@ -1,0 +1,7 @@
+Palette for Casablanca
+==============================
+Warm      : #877b65  (RGB: 135, 123, 101)
+Cool      : #395960  (RGB: 57, 89, 96)
+Nature    : #4d5f50  (RGB: 77, 95, 80)
+Bright    : #dad1b6  (RGB: 218, 209, 182)
+Neutral   : #4e5e50  (RGB: 78, 94, 80)

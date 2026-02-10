@@ -1,0 +1,7 @@
+Palette for Johannesburg
+==============================
+Warm      : #9c8d71  (RGB: 156, 141, 113)
+Cool      : #465c66  (RGB: 70, 92, 102)
+Nature    : #606b58  (RGB: 96, 107, 88)
+Bright    : #d9d2c0  (RGB: 217, 210, 192)
+Neutral   : #687161  (RGB: 104, 113, 97)

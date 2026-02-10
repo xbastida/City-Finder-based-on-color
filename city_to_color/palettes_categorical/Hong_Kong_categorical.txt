@@ -1,0 +1,7 @@
+Palette for Hong_Kong
+==============================
+Warm      : #948571  (RGB: 148, 133, 113)
+Cool      : #364245  (RGB: 54, 66, 69)
+Nature    : #3d5142  (RGB: 61, 81, 66)
+Bright    : #dfd9cb  (RGB: 223, 217, 203)
+Neutral   : #49574c  (RGB: 73, 87, 76)

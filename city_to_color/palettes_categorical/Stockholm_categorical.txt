@@ -1,0 +1,7 @@
+Palette for Stockholm
+==============================
+Warm      : #675649  (RGB: 103, 86, 73)
+Cool      : #2d393c  (RGB: 45, 57, 60)
+Nature    : #454e3f  (RGB: 69, 78, 63)
+Bright    : #484e42  (RGB: 72, 78, 66)
+Neutral   : #444a3f  (RGB: 68, 74, 63)

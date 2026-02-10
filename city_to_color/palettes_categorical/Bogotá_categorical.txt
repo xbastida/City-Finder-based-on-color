@@ -1,0 +1,7 @@
+Palette for Bogotá
+==============================
+Warm      : #6b5e4c  (RGB: 107, 94, 76)
+Cool      : #505e70  (RGB: 80, 94, 112)
+Nature    : #3f4c33  (RGB: 63, 76, 51)
+Bright    : #e9e7db  (RGB: 233, 231, 219)
+Neutral   : #5a5c4b  (RGB: 90, 92, 75)

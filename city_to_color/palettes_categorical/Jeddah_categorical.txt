@@ -1,0 +1,7 @@
+Palette for Jeddah
+==============================
+Warm      : #95896b  (RGB: 149, 137, 107)
+Cool      : #807b61  (RGB: 128, 123, 97)
+Nature    : #4c5544  (RGB: 76, 85, 68)
+Bright    : #e1dbbc  (RGB: 225, 219, 188)
+Neutral   : #4f5545  (RGB: 79, 85, 69)

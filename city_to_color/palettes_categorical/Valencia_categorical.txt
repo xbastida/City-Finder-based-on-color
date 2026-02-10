@@ -1,0 +1,7 @@
+Palette for Valencia
+==============================
+Warm      : #84745e  (RGB: 132, 116, 94)
+Cool      : #657d8f  (RGB: 101, 125, 143)
+Nature    : #5c6a52  (RGB: 92, 106, 82)
+Bright    : #dad8c6  (RGB: 218, 216, 198)
+Neutral   : #59634d  (RGB: 89, 99, 77)

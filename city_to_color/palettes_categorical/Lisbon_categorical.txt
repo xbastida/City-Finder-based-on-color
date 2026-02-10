@@ -1,0 +1,7 @@
+Palette for Lisbon
+==============================
+Warm      : #94836c  (RGB: 148, 131, 108)
+Cool      : #6c725c  (RGB: 108, 114, 92)
+Nature    : #425a45  (RGB: 66, 90, 69)
+Bright    : #e1d9c3  (RGB: 225, 217, 195)
+Neutral   : #445b49  (RGB: 68, 91, 73)

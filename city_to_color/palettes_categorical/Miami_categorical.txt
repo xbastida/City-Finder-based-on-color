@@ -1,0 +1,7 @@
+Palette for Miami
+==============================
+Warm      : #776c58  (RGB: 119, 108, 88)
+Cool      : #3a484c  (RGB: 58, 72, 76)
+Nature    : #475d49  (RGB: 71, 93, 73)
+Bright    : #deddd0  (RGB: 222, 221, 208)
+Neutral   : #596a59  (RGB: 89, 106, 89)

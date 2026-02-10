@@ -1,0 +1,7 @@
+Palette for Algiers
+==============================
+Warm      : #8b806a  (RGB: 139, 128, 106)
+Cool      : #274346  (RGB: 39, 67, 70)
+Nature    : #525e4c  (RGB: 82, 94, 76)
+Bright    : #dcd5c0  (RGB: 220, 213, 192)
+Neutral   : #36443b  (RGB: 54, 68, 59)

@@ -1,0 +1,7 @@
+Palette for Belo_Horizonte
+==============================
+Warm      : #635847  (RGB: 99, 88, 71)
+Cool      : #5f5a4c  (RGB: 95, 90, 76)
+Nature    : #3a4032  (RGB: 58, 64, 50)
+Bright    : #f0efe6  (RGB: 240, 239, 230)
+Neutral   : #545246  (RGB: 84, 82, 70)

@@ -1,0 +1,7 @@
+Palette for Seattle
+==============================
+Warm      : #9c8a72  (RGB: 156, 138, 114)
+Cool      : #1d2d30  (RGB: 29, 45, 48)
+Nature    : #536050  (RGB: 83, 96, 80)
+Bright    : #e3e2d8  (RGB: 227, 226, 216)
+Neutral   : #697067  (RGB: 105, 112, 103)

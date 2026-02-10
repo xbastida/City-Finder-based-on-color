@@ -1,0 +1,7 @@
+Palette for Córdoba
+==============================
+Warm      : #655b48  (RGB: 101, 91, 72)
+Cool      : #6a6555  (RGB: 106, 101, 85)
+Nature    : #414636  (RGB: 65, 70, 54)
+Bright    : #eae8dd  (RGB: 234, 232, 221)
+Neutral   : #615e4f  (RGB: 97, 94, 79)

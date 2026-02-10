@@ -1,0 +1,7 @@
+Palette for Manila
+==============================
+Warm      : #695d4d  (RGB: 105, 93, 77)
+Cool      : #324145  (RGB: 50, 65, 69)
+Nature    : #4d5746  (RGB: 77, 87, 70)
+Bright    : #e1dfd7  (RGB: 225, 223, 215)
+Neutral   : #4c5246  (RGB: 76, 82, 70)

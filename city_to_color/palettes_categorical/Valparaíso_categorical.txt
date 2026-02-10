@@ -1,0 +1,7 @@
+Palette for Valparaíso
+==============================
+Warm      : #766a58  (RGB: 118, 106, 88)
+Cool      : #10212d  (RGB: 16, 33, 45)
+Nature    : #414a39  (RGB: 65, 74, 57)
+Bright    : #d9cab8  (RGB: 217, 202, 184)
+Neutral   : #4c4f4d  (RGB: 76, 79, 77)

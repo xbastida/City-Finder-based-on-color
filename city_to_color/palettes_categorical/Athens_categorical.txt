@@ -1,0 +1,7 @@
+Palette for Athens
+==============================
+Warm      : #82775c  (RGB: 130, 119, 92)
+Cool      : #375158  (RGB: 55, 81, 88)
+Nature    : #4e5942  (RGB: 78, 89, 66)
+Bright    : #e9eae0  (RGB: 233, 234, 224)
+Neutral   : #4d5741  (RGB: 77, 87, 65)

@@ -1,0 +1,7 @@
+Palette for Copenhagen
+==============================
+Warm      : #5d5041  (RGB: 93, 80, 65)
+Cool      : #2a3237  (RGB: 42, 50, 55)
+Nature    : #414a38  (RGB: 65, 74, 56)
+Bright    : #e1ddd3  (RGB: 225, 221, 211)
+Neutral   : #4a4d41  (RGB: 74, 77, 65)

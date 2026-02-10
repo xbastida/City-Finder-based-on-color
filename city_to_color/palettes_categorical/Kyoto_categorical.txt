@@ -1,0 +1,7 @@
+Palette for Kyoto
+==============================
+Warm      : #6a5e4d  (RGB: 106, 94, 77)
+Cool      : #374145  (RGB: 55, 65, 69)
+Nature    : #45513e  (RGB: 69, 81, 62)
+Bright    : #ddd4bf  (RGB: 221, 212, 191)
+Neutral   : #5f6459  (RGB: 95, 100, 89)

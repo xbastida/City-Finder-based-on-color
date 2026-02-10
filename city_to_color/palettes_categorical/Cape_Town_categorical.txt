@@ -1,0 +1,7 @@
+Palette for Cape_Town
+==============================
+Warm      : #7e6f59  (RGB: 126, 111, 89)
+Cool      : #3e565e  (RGB: 62, 86, 94)
+Nature    : #475b48  (RGB: 71, 91, 72)
+Bright    : #dfe6d9  (RGB: 223, 230, 217)
+Neutral   : #45594a  (RGB: 69, 89, 74)

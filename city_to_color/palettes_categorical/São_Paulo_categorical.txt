@@ -1,0 +1,7 @@
+Palette for São_Paulo
+==============================
+Warm      : #6b624d  (RGB: 107, 98, 77)
+Cool      : #5b5c49  (RGB: 91, 92, 73)
+Nature    : #4b513e  (RGB: 75, 81, 62)
+Bright    : #5b5c49  (RGB: 91, 92, 73)
+Neutral   : #515441  (RGB: 81, 84, 65)

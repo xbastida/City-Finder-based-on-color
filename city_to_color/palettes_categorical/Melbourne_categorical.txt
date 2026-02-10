@@ -1,0 +1,7 @@
+Palette for Melbourne
+==============================
+Warm      : #655b4b  (RGB: 101, 91, 75)
+Cool      : #3d4751  (RGB: 61, 71, 81)
+Nature    : #3b4434  (RGB: 59, 68, 52)
+Bright    : #e6e4d8  (RGB: 230, 228, 216)
+Neutral   : #5e5e54  (RGB: 94, 94, 84)

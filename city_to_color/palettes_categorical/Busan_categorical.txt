@@ -1,0 +1,7 @@
+Palette for Busan
+==============================
+Warm      : #80725e  (RGB: 128, 114, 94)
+Cool      : #526675  (RGB: 82, 102, 117)
+Nature    : #3b4837  (RGB: 59, 72, 55)
+Bright    : #e9e1d0  (RGB: 233, 225, 208)
+Neutral   : #565c4e  (RGB: 86, 92, 78)

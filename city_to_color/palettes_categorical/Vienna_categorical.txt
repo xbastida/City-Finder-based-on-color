@@ -1,0 +1,7 @@
+Palette for Vienna
+==============================
+Warm      : #645648  (RGB: 100, 86, 72)
+Cool      : #606253  (RGB: 96, 98, 83)
+Nature    : #495541  (RGB: 73, 85, 65)
+Bright    : #e1dfd0  (RGB: 225, 223, 208)
+Neutral   : #5b5e50  (RGB: 91, 94, 80)

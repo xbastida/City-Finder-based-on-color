@@ -1,0 +1,7 @@
+Palette for Barcelona
+==============================
+Warm      : #756754  (RGB: 117, 103, 84)
+Cool      : #3e595a  (RGB: 62, 89, 90)
+Nature    : #4b5a46  (RGB: 75, 90, 70)
+Bright    : #e0dfcc  (RGB: 224, 223, 204)
+Neutral   : #4b5443  (RGB: 75, 84, 67)

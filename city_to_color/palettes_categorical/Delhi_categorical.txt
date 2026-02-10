@@ -1,0 +1,7 @@
+Palette for Delhi
+==============================
+Warm      : #7e745b  (RGB: 126, 116, 91)
+Cool      : #565c44  (RGB: 86, 92, 68)
+Nature    : #4a553d  (RGB: 74, 85, 61)
+Bright    : #565c44  (RGB: 86, 92, 68)
+Neutral   : #49513a  (RGB: 73, 81, 58)

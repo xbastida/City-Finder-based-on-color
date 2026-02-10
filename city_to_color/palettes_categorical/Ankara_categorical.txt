@@ -1,0 +1,7 @@
+Palette for Ankara
+==============================
+Warm      : #746550  (RGB: 116, 101, 80)
+Cool      : #64654f  (RGB: 100, 101, 79)
+Nature    : #4c5b43  (RGB: 76, 91, 67)
+Bright    : #e5e2d1  (RGB: 229, 226, 209)
+Neutral   : #4e5640  (RGB: 78, 86, 64)

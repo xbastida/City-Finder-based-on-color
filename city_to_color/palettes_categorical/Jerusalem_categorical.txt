@@ -1,0 +1,7 @@
+Palette for Jerusalem
+==============================
+Warm      : #847b61  (RGB: 132, 123, 97)
+Cool      : #656652  (RGB: 101, 102, 82)
+Nature    : #4b523f  (RGB: 75, 82, 63)
+Bright    : #e1dac1  (RGB: 225, 218, 193)
+Neutral   : #525645  (RGB: 82, 86, 69)

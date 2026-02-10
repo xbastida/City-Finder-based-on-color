@@ -1,0 +1,7 @@
+Palette for Bangkok
+==============================
+Warm      : #786956  (RGB: 120, 105, 86)
+Cool      : #5e6553  (RGB: 94, 101, 83)
+Nature    : #545e4c  (RGB: 84, 94, 76)
+Bright    : #dbd7c3  (RGB: 219, 215, 195)
+Neutral   : #586150  (RGB: 88, 97, 80)

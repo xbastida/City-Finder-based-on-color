@@ -1,0 +1,7 @@
+Palette for Alexandria
+==============================
+Warm      : #90866c  (RGB: 144, 134, 108)
+Cool      : #5d614d  (RGB: 93, 97, 77)
+Nature    : #49543e  (RGB: 73, 84, 62)
+Bright    : #ded6be  (RGB: 222, 214, 190)
+Neutral   : #424b3a  (RGB: 66, 75, 58)

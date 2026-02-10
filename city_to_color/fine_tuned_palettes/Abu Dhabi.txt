@@ -1,0 +1,7 @@
+City: Abu Dhabi
+==============================
+warm    #94876b  Liwa Dune — Warm sandy tones reflecting the vast desert landscape surrounding the city.
+cold    #052f31  Corniche Teal — A deep, rich turquoise inspired by the waters of the Persian Gulf.
+nature  #505b49  Mangrove Olive — Muted green representing the Eastern Mangrove Lagoon National Park.
+bright  #e2dbbf  Grand Mosque Marble — A bright, warm white inspired by the Sheikh Zayed Grand Mosque.
+neutral #5b6453  Glass Tower Grey — A balanced urban grey reflecting the skyline's modern architecture.

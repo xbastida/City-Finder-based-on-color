@@ -1,0 +1,7 @@
+Palette for Mexico_City
+==============================
+Warm      : #746654  (RGB: 116, 102, 84)
+Cool      : #6c6654  (RGB: 108, 102, 84)
+Nature    : #46503d  (RGB: 70, 80, 61)
+Bright    : #e7e3d4  (RGB: 231, 227, 212)
+Neutral   : #535644  (RGB: 83, 86, 68)

@@ -1,0 +1,7 @@
+Palette for Rome
+==============================
+Warm      : #786d57  (RGB: 120, 109, 87)
+Cool      : #5b614c  (RGB: 91, 97, 76)
+Nature    : #46533e  (RGB: 70, 83, 62)
+Bright    : #e1dfc6  (RGB: 225, 223, 198)
+Neutral   : #48533f  (RGB: 72, 83, 63)

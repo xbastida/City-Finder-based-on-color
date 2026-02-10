@@ -1,0 +1,7 @@
+Palette for Riyadh
+==============================
+Warm      : #8e8266  (RGB: 142, 130, 102)
+Cool      : #837f6a  (RGB: 131, 127, 106)
+Nature    : #535948  (RGB: 83, 89, 72)
+Bright    : #e3e1cf  (RGB: 227, 225, 207)
+Neutral   : #747564  (RGB: 116, 117, 100)

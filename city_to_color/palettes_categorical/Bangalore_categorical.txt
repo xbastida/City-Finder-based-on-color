@@ -1,0 +1,7 @@
+Palette for Bangalore
+==============================
+Warm      : #80755e  (RGB: 128, 117, 94)
+Cool      : #6c6b56  (RGB: 108, 107, 86)
+Nature    : #424e39  (RGB: 66, 78, 57)
+Bright    : #e4dbc9  (RGB: 228, 219, 201)
+Neutral   : #545946  (RGB: 84, 89, 70)

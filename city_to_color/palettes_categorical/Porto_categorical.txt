@@ -1,0 +1,7 @@
+Palette for Porto
+==============================
+Warm      : #766247  (RGB: 118, 98, 71)
+Cool      : #262e36  (RGB: 38, 46, 54)
+Nature    : #36442e  (RGB: 54, 68, 46)
+Bright    : #e6e3d8  (RGB: 230, 227, 216)
+Neutral   : #5a5c4d  (RGB: 90, 92, 77)

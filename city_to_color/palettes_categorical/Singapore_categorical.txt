@@ -1,0 +1,7 @@
+Palette for Singapore
+==============================
+Warm      : #736451  (RGB: 115, 100, 81)
+Cool      : #0d232b  (RGB: 13, 35, 43)
+Nature    : #334a34  (RGB: 51, 74, 52)
+Bright    : #e3dac9  (RGB: 227, 218, 201)
+Neutral   : #304534  (RGB: 48, 69, 52)

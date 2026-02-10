@@ -1,0 +1,7 @@
+City: Addis Ababa
+==============================
+warm    #6f6345  Highland Earth — Rich, volcanic soil tones characteristic of the Ethiopian plateau.
+cold    #605c3f  Entoto Shadow — Deep, cool browns found in the shadows of the surrounding Mount Entoto.
+nature  #454f32  Shoa Eucalyptus — The distinct, dusty green of the eucalyptus trees dotting the city.
+bright  #eeecda  Coptic Linen — A soft, off-white shade inspired by traditional cotton garments (Gabbi).
+neutral #4f4e32  Merkato Dust — A utilitarian urban brown reflecting the bustling open-air market.

@@ -1,0 +1,7 @@
+Palette for Milan
+==============================
+Warm      : #685948  (RGB: 104, 89, 72)
+Cool      : #595746  (RGB: 89, 87, 70)
+Nature    : #424e3c  (RGB: 66, 78, 60)
+Bright    : #e7e3ce  (RGB: 231, 227, 206)
+Neutral   : #4b4f3f  (RGB: 75, 79, 63)

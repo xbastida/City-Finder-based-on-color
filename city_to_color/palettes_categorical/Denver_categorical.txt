@@ -1,0 +1,7 @@
+Palette for Denver
+==============================
+Warm      : #8a8169  (RGB: 138, 129, 105)
+Cool      : #737662  (RGB: 115, 118, 98)
+Nature    : #545d48  (RGB: 84, 93, 72)
+Bright    : #e6e3d4  (RGB: 230, 227, 212)
+Neutral   : #676c5a  (RGB: 103, 108, 90)

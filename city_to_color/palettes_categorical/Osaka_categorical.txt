@@ -1,0 +1,7 @@
+Palette for Osaka
+==============================
+Warm      : #837760  (RGB: 131, 119, 96)
+Cool      : #434f56  (RGB: 67, 79, 86)
+Nature    : #4e5445  (RGB: 78, 84, 69)
+Bright    : #e4dbc6  (RGB: 228, 219, 198)
+Neutral   : #64685c  (RGB: 100, 104, 92)

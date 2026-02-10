@@ -1,0 +1,7 @@
+Palette for Dublin
+==============================
+Warm      : #685b4b  (RGB: 104, 91, 75)
+Cool      : #2b3438  (RGB: 43, 52, 56)
+Nature    : #3e4839  (RGB: 62, 72, 57)
+Bright    : #e5e4dc  (RGB: 229, 228, 220)
+Neutral   : #495045  (RGB: 73, 80, 69)

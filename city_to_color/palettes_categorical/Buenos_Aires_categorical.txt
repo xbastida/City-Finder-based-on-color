@@ -1,0 +1,7 @@
+Palette for Buenos_Aires
+==============================
+Warm      : #52473c  (RGB: 82, 71, 60)
+Cool      : #59564c  (RGB: 89, 86, 76)
+Nature    : #373e31  (RGB: 55, 62, 49)
+Bright    : #eaeae0  (RGB: 234, 234, 224)
+Neutral   : #55534a  (RGB: 85, 83, 74)

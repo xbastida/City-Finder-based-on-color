@@ -1,0 +1,7 @@
+Palette for Los_Angeles
+==============================
+Warm      : #887b63  (RGB: 136, 123, 99)
+Cool      : #7b7f6e  (RGB: 123, 127, 110)
+Nature    : #646a59  (RGB: 100, 106, 89)
+Bright    : #e3e2d3  (RGB: 227, 226, 211)
+Neutral   : #797d6d  (RGB: 121, 125, 109)

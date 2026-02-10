@@ -1,0 +1,7 @@
+Palette for Brisbane
+==============================
+Warm      : #716152  (RGB: 113, 97, 82)
+Cool      : #293237  (RGB: 41, 50, 55)
+Nature    : #495342  (RGB: 73, 83, 66)
+Bright    : #e1e2d9  (RGB: 225, 226, 217)
+Neutral   : #61665b  (RGB: 97, 102, 91)

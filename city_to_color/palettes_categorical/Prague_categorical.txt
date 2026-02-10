@@ -1,0 +1,7 @@
+Palette for Prague
+==============================
+Warm      : #6f624d  (RGB: 111, 98, 77)
+Cool      : #555947  (RGB: 85, 89, 71)
+Nature    : #485342  (RGB: 72, 83, 66)
+Bright    : #555947  (RGB: 85, 89, 71)
+Neutral   : #484f3f  (RGB: 72, 79, 63)

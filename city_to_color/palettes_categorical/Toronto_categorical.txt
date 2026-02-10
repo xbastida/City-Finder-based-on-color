@@ -1,0 +1,7 @@
+Palette for Toronto
+==============================
+Warm      : #827964  (RGB: 130, 121, 100)
+Cool      : #5e6858  (RGB: 94, 104, 88)
+Nature    : #495a4a  (RGB: 73, 90, 74)
+Bright    : #eae6d9  (RGB: 234, 230, 217)
+Neutral   : #586454  (RGB: 88, 100, 84)

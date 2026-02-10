@@ -1,0 +1,7 @@
+Palette for Atlanta
+==============================
+Warm      : #857960  (RGB: 133, 121, 96)
+Cool      : #2d3c3f  (RGB: 45, 60, 63)
+Nature    : #555d48  (RGB: 85, 93, 72)
+Bright    : #e6e6dc  (RGB: 230, 230, 220)
+Neutral   : #656a59  (RGB: 101, 106, 89)

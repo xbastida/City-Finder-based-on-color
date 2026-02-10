@@ -1,0 +1,7 @@
+Palette for Abu_Dhabi
+==============================
+Warm      : #92856a  (RGB: 146, 133, 106)
+Cool      : #052f31  (RGB: 5, 47, 49)
+Nature    : #505b49  (RGB: 80, 91, 73)
+Bright    : #dfd8bc  (RGB: 223, 216, 188)
+Neutral   : #5b6453  (RGB: 91, 100, 83)

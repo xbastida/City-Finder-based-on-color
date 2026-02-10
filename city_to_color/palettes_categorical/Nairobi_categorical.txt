@@ -1,0 +1,7 @@
+Palette for Nairobi
+==============================
+Warm      : #766b53  (RGB: 118, 107, 83)
+Cool      : #586d78  (RGB: 88, 109, 120)
+Nature    : #47533a  (RGB: 71, 83, 58)
+Bright    : #5d6049  (RGB: 93, 96, 73)
+Neutral   : #4b533b  (RGB: 75, 83, 59)

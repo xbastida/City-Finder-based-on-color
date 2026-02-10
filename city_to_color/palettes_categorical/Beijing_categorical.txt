@@ -1,0 +1,7 @@
+Palette for Beijing
+==============================
+Warm      : #7b7059  (RGB: 123, 112, 89)
+Cool      : #626451  (RGB: 98, 100, 81)
+Nature    : #485240  (RGB: 72, 82, 64)
+Bright    : #d4c8af  (RGB: 212, 200, 175)
+Neutral   : #525847  (RGB: 82, 88, 71)

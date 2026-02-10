@@ -1,0 +1,7 @@
+Palette for Dakar
+==============================
+Warm      : #897e5b  (RGB: 137, 126, 91)
+Cool      : #66684c  (RGB: 102, 104, 76)
+Nature    : #505a41  (RGB: 80, 90, 65)
+Bright    : #e8e4c6  (RGB: 232, 228, 198)
+Neutral   : #454d35  (RGB: 69, 77, 53)

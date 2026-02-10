@@ -1,0 +1,7 @@
+Palette for Marrakech
+==============================
+Warm      : #92866c  (RGB: 146, 134, 108)
+Cool      : #6f705a  (RGB: 111, 112, 90)
+Nature    : #4d5a46  (RGB: 77, 90, 70)
+Bright    : #e6dcc0  (RGB: 230, 220, 192)
+Neutral   : #4c5744  (RGB: 76, 87, 68)

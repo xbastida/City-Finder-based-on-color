@@ -1,0 +1,7 @@
+Palette for Calgary
+==============================
+Warm      : #8f816a  (RGB: 143, 129, 106)
+Cool      : #253134  (RGB: 37, 49, 52)
+Nature    : #535e4a  (RGB: 83, 94, 74)
+Bright    : #e5e2d8  (RGB: 229, 226, 216)
+Neutral   : #6b7161  (RGB: 107, 113, 97)

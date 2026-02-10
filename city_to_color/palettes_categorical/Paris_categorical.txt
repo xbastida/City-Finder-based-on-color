@@ -1,0 +1,7 @@
+Palette for Paris
+==============================
+Warm      : #716552  (RGB: 113, 101, 82)
+Cool      : #4f666f  (RGB: 79, 102, 111)
+Nature    : #485545  (RGB: 72, 85, 69)
+Bright    : #e4ddc6  (RGB: 228, 221, 198)
+Neutral   : #4c584a  (RGB: 76, 88, 74)

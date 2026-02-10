@@ -1,0 +1,7 @@
+Palette for Austin
+==============================
+Warm      : #8f856b  (RGB: 143, 133, 107)
+Cool      : #6f745b  (RGB: 111, 116, 91)
+Nature    : #525e43  (RGB: 82, 94, 67)
+Bright    : #e4e0ce  (RGB: 228, 224, 206)
+Neutral   : #576149  (RGB: 87, 97, 73)

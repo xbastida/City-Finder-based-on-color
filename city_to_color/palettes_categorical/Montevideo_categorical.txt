@@ -1,0 +1,7 @@
+Palette for Montevideo
+==============================
+Warm      : #786b53  (RGB: 120, 107, 83)
+Cool      : #36474b  (RGB: 54, 71, 75)
+Nature    : #4f5848  (RGB: 79, 88, 72)
+Bright    : #e4dec7  (RGB: 228, 222, 199)
+Neutral   : #232822  (RGB: 35, 40, 34)

@@ -1,0 +1,7 @@
+Palette for Tunis
+==============================
+Warm      : #b29b6e  (RGB: 178, 155, 110)
+Cool      : #a7966a  (RGB: 167, 150, 106)
+Nature    : #64714c  (RGB: 100, 113, 76)
+Bright    : #ede3d7  (RGB: 237, 227, 215)
+Neutral   : #677055  (RGB: 103, 112, 85)

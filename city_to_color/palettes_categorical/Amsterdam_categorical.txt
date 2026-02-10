@@ -1,0 +1,7 @@
+Palette for Amsterdam
+==============================
+Warm      : #534c3e  (RGB: 83, 76, 62)
+Cool      : #293437  (RGB: 41, 52, 55)
+Nature    : #3d4b3b  (RGB: 61, 75, 59)
+Bright    : #f3f7ed  (RGB: 243, 247, 237)
+Neutral   : #3c493a  (RGB: 60, 73, 58)

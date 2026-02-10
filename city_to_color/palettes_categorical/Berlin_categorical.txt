@@ -1,0 +1,7 @@
+Palette for Berlin
+==============================
+Warm      : #695c4e  (RGB: 105, 92, 78)
+Cool      : #354045  (RGB: 53, 64, 69)
+Nature    : #44503d  (RGB: 68, 80, 61)
+Bright    : #e8e7de  (RGB: 232, 231, 222)
+Neutral   : #565c4f  (RGB: 86, 92, 79)

@@ -1,0 +1,7 @@
+Palette for Seoul
+==============================
+Warm      : #786e5a  (RGB: 120, 110, 90)
+Cool      : #4d5a62  (RGB: 77, 90, 98)
+Nature    : #3f4835  (RGB: 63, 72, 53)
+Bright    : #e2d7c2  (RGB: 226, 215, 194)
+Neutral   : #505545  (RGB: 80, 85, 69)

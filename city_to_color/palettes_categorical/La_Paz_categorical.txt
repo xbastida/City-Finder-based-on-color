@@ -1,0 +1,7 @@
+Palette for La_Paz
+==============================
+Warm      : #746a57  (RGB: 116, 106, 87)
+Cool      : #706a5a  (RGB: 112, 106, 90)
+Nature    : #484e3d  (RGB: 72, 78, 61)
+Bright    : #dfd7c6  (RGB: 223, 215, 198)
+Neutral   : #5f5d4f  (RGB: 95, 93, 79)

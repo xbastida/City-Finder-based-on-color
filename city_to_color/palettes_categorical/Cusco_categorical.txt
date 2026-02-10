@@ -1,0 +1,7 @@
+Palette for Cusco
+==============================
+Warm      : #736148  (RGB: 115, 97, 72)
+Cool      : #5e7a87  (RGB: 94, 122, 135)
+Nature    : #353d2a  (RGB: 53, 61, 42)
+Bright    : #685a43  (RGB: 104, 90, 67)
+Neutral   : #46422c  (RGB: 70, 66, 44)

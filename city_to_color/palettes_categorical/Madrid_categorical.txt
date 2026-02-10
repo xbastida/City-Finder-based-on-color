@@ -1,0 +1,7 @@
+Palette for Madrid
+==============================
+Warm      : #7c6f5a  (RGB: 124, 111, 90)
+Cool      : #696b57  (RGB: 105, 107, 87)
+Nature    : #505d48  (RGB: 80, 93, 72)
+Bright    : #dad2bd  (RGB: 218, 210, 189)
+Neutral   : #58604e  (RGB: 88, 96, 78)

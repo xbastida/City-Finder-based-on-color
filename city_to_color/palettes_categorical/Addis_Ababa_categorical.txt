@@ -1,0 +1,7 @@
+Palette for Addis_Ababa
+==============================
+Warm      : #6d6143  (RGB: 109, 97, 67)
+Cool      : #605c3f  (RGB: 96, 92, 63)
+Nature    : #434d30  (RGB: 67, 77, 48)
+Bright    : #ecead8  (RGB: 236, 234, 216)
+Neutral   : #4d4c30  (RGB: 77, 76, 48)

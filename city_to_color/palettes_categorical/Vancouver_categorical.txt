@@ -1,0 +1,7 @@
+Palette for Vancouver
+==============================
+Warm      : #90816b  (RGB: 144, 129, 107)
+Cool      : #212d31  (RGB: 33, 45, 49)
+Nature    : #515d4b  (RGB: 81, 93, 75)
+Bright    : #ebece7  (RGB: 235, 236, 231)
+Neutral   : #656c5e  (RGB: 101, 108, 94)

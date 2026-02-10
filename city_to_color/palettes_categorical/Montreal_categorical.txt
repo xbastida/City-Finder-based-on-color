@@ -1,0 +1,7 @@
+Palette for Montreal
+==============================
+Warm      : #79705d  (RGB: 121, 112, 93)
+Cool      : #18292a  (RGB: 24, 41, 42)
+Nature    : #45533e  (RGB: 69, 83, 62)
+Bright    : #e4e0d0  (RGB: 228, 224, 208)
+Neutral   : #59614f  (RGB: 89, 97, 79)

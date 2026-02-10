@@ -1,0 +1,7 @@
+Palette for Sydney
+==============================
+Warm      : #635649  (RGB: 99, 86, 73)
+Cool      : #143234  (RGB: 20, 50, 52)
+Nature    : #3c4a3a  (RGB: 60, 74, 58)
+Bright    : #e4e2db  (RGB: 228, 226, 219)
+Neutral   : #46524b  (RGB: 70, 82, 75)

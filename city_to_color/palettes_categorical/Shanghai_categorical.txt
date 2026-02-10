@@ -1,0 +1,7 @@
+Palette for Shanghai
+==============================
+Warm      : #716453  (RGB: 113, 100, 83)
+Cool      : #626353  (RGB: 98, 99, 83)
+Nature    : #4a5542  (RGB: 74, 85, 66)
+Bright    : #d6d0be  (RGB: 214, 208, 190)
+Neutral   : #585e4e  (RGB: 88, 94, 78)

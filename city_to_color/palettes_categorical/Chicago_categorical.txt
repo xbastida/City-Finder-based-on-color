@@ -1,0 +1,7 @@
+Palette for Chicago
+==============================
+Warm      : #7c725d  (RGB: 124, 114, 93)
+Cool      : #0c2b2d  (RGB: 12, 43, 45)
+Nature    : #485541  (RGB: 72, 85, 65)
+Bright    : #e3dfd3  (RGB: 227, 223, 211)
+Neutral   : #5e6558  (RGB: 94, 101, 88)

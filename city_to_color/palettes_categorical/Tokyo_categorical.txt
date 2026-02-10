@@ -1,0 +1,7 @@
+Palette for Tokyo
+==============================
+Warm      : #6e624e  (RGB: 110, 98, 78)
+Cool      : #3e4751  (RGB: 62, 71, 81)
+Nature    : #474e40  (RGB: 71, 78, 64)
+Bright    : #f4f3ee  (RGB: 244, 243, 238)
+Neutral   : #5b5e52  (RGB: 91, 94, 82)

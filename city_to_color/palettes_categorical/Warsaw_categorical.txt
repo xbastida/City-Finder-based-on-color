@@ -1,0 +1,7 @@
+Palette for Warsaw
+==============================
+Warm      : #746650  (RGB: 116, 102, 80)
+Cool      : #46575b  (RGB: 70, 87, 91)
+Nature    : #45513e  (RGB: 69, 81, 62)
+Bright    : #ecebde  (RGB: 236, 235, 222)
+Neutral   : #434d3c  (RGB: 67, 77, 60)

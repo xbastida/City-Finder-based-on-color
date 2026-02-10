@@ -1,0 +1,7 @@
+Palette for Oslo
+==============================
+Warm      : #6a584c  (RGB: 106, 88, 76)
+Cool      : #2a3035  (RGB: 42, 48, 53)
+Nature    : #3b4835  (RGB: 59, 72, 53)
+Bright    : #e2dcd3  (RGB: 226, 220, 211)
+Neutral   : #474a43  (RGB: 71, 74, 67)

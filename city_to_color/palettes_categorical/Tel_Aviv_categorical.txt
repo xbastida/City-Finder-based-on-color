@@ -1,0 +1,7 @@
+Palette for Tel_Aviv
+==============================
+Warm      : #9e9071  (RGB: 158, 144, 113)
+Cool      : #071e2b  (RGB: 7, 30, 43)
+Nature    : #54624d  (RGB: 84, 98, 77)
+Bright    : #e3dabe  (RGB: 227, 218, 190)
+Neutral   : #425244  (RGB: 66, 82, 68)

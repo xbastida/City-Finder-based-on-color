@@ -1,0 +1,7 @@
+Palette for Brussels
+==============================
+Warm      : #615949  (RGB: 97, 89, 73)
+Cool      : #4f5747  (RGB: 79, 87, 71)
+Nature    : #485242  (RGB: 72, 82, 66)
+Bright    : #dcd8c2  (RGB: 220, 216, 194)
+Neutral   : #4b5345  (RGB: 75, 83, 69)

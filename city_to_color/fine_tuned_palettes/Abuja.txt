@@ -1,0 +1,7 @@
+City: Abuja
+==============================
+warm    #91845e  Zuma Rock Gold — A monolith-inspired beige capturing the city's iconic geological features.
+cold    #6a7352  Harmattan Haze — A cool, dusty olive tone reminiscent of the seasonal atmospheric haze.
+nature  #626f4f  Millennium Park Green — A rich vegetation shade from the city's planned green spaces.
+bright  #dbdace  National Assembly White — A pale, sunlit stone color from the government district.
+neutral #4a5c3d  Aso Granite — Dark, grounding mineral tones from the Aso Rock outcrop.

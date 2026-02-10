@@ -1,0 +1,7 @@
+Palette for Lyon
+==============================
+Warm      : #726451  (RGB: 114, 100, 81)
+Cool      : #565f4a  (RGB: 86, 95, 74)
+Nature    : #465842  (RGB: 70, 88, 66)
+Bright    : #dfdac5  (RGB: 223, 218, 197)
+Neutral   : #455540  (RGB: 69, 85, 64)

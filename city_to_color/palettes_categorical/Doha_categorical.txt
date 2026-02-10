@@ -1,0 +1,7 @@
+Palette for Doha
+==============================
+Warm      : #968b6f  (RGB: 150, 139, 111)
+Cool      : #656b57  (RGB: 101, 107, 87)
+Nature    : #535f4a  (RGB: 83, 95, 74)
+Bright    : #e0dac0  (RGB: 224, 218, 192)
+Neutral   : #4f5948  (RGB: 79, 89, 72)

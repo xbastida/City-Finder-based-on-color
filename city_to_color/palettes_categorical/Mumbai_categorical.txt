@@ -1,0 +1,7 @@
+Palette for Mumbai
+==============================
+Warm      : #746954  (RGB: 116, 105, 84)
+Cool      : #1c2f32  (RGB: 28, 47, 50)
+Nature    : #4c5547  (RGB: 76, 85, 71)
+Bright    : #5c6052  (RGB: 92, 96, 82)
+Neutral   : #575d50  (RGB: 87, 93, 80)

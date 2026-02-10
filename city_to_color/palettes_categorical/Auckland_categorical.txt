@@ -1,0 +1,7 @@
+Palette for Auckland
+==============================
+Warm      : #7d6e59  (RGB: 125, 110, 89)
+Cool      : #0b373a  (RGB: 11, 55, 58)
+Nature    : #425342  (RGB: 66, 83, 66)
+Bright    : #e6e5e1  (RGB: 230, 229, 225)
+Neutral   : #455952  (RGB: 69, 89, 82)

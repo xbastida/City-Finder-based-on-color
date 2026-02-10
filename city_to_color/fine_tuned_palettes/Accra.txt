@@ -1,0 +1,7 @@
+City Accra
+==============================
+warm    #8b8063  Jamestown Clay — Earthen tones seen in the historic districts and timber markets.
+cold    #757559  Atlantic Mist — A grey-green hue inspired by the coastal fog and ocean horizon.
+nature  #5c674a  Aburi Canopy — Deep tropical greens reflecting the nearby botanical gardens and flora.
+bright  #e6e0c8  Labadi Sand — A warm, high-brightness beach tone from the famous coastline.
+neutral #525c40  Independence Arch — A sturdy, shadowed stone color from the Black Star Square monuments.

@@ -1,0 +1,7 @@
+Palette for Ottawa
+==============================
+Warm      : #8e856c  (RGB: 142, 133, 108)
+Cool      : #5d6754  (RGB: 93, 103, 84)
+Nature    : #586350  (RGB: 88, 99, 80)
+Bright    : #f0efe5  (RGB: 240, 239, 229)
+Neutral   : #576150  (RGB: 87, 97, 80)

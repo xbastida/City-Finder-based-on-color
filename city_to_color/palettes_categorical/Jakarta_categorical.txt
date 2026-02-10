@@ -1,0 +1,7 @@
+Palette for Jakarta
+==============================
+Warm      : #685e4d  (RGB: 104, 94, 77)
+Cool      : #5b6050  (RGB: 91, 96, 80)
+Nature    : #515a49  (RGB: 81, 90, 73)
+Bright    : #dfddd3  (RGB: 223, 221, 211)
+Neutral   : #585e4e  (RGB: 88, 94, 78)

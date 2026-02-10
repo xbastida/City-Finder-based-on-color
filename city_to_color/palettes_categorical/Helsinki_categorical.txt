@@ -1,0 +1,7 @@
+Palette for Helsinki
+==============================
+Warm      : #7f6a5e  (RGB: 127, 106, 94)
+Cool      : #30393e  (RGB: 48, 57, 62)
+Nature    : #3e4d3b  (RGB: 62, 77, 59)
+Bright    : #ebeae5  (RGB: 235, 234, 229)
+Neutral   : #575d54  (RGB: 87, 93, 84)

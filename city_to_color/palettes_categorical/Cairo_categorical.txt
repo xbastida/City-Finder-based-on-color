@@ -1,0 +1,7 @@
+Palette for Cairo
+==============================
+Warm      : #716954  (RGB: 113, 105, 84)
+Cool      : #1f4446  (RGB: 31, 68, 70)
+Nature    : #495343  (RGB: 73, 83, 67)
+Bright    : #ded4b9  (RGB: 222, 212, 185)
+Neutral   : #464c3e  (RGB: 70, 76, 62)

@@ -1,0 +1,7 @@
+Palette for Munich
+==============================
+Warm      : #6a5d4a  (RGB: 106, 93, 74)
+Cool      : #535b47  (RGB: 83, 91, 71)
+Nature    : #475440  (RGB: 71, 84, 64)
+Bright    : #e1ddcd  (RGB: 225, 221, 205)
+Neutral   : #4a5341  (RGB: 74, 83, 65)

@@ -1,0 +1,7 @@
+Palette for New_York_City
+==============================
+Warm      : #817661  (RGB: 129, 118, 97)
+Cool      : #545f4d  (RGB: 84, 95, 77)
+Nature    : #3c4d39  (RGB: 60, 77, 57)
+Bright    : #e3e0d1  (RGB: 227, 224, 209)
+Neutral   : #4d5a48  (RGB: 77, 90, 72)

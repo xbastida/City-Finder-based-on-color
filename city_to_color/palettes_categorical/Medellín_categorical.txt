@@ -1,0 +1,7 @@
+Palette for Medellín
+==============================
+Warm      : #635a49  (RGB: 99, 90, 73)
+Cool      : #595846  (RGB: 89, 88, 70)
+Nature    : #3c452f  (RGB: 60, 69, 47)
+Bright    : #e6e3d6  (RGB: 230, 227, 214)
+Neutral   : #4f503d  (RGB: 79, 80, 61)

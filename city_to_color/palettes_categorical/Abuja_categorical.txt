@@ -1,0 +1,7 @@
+Palette for Abuja
+==============================
+Warm      : #8f825d  (RGB: 143, 130, 93)
+Cool      : #6a7352  (RGB: 106, 115, 82)
+Nature    : #606d4d  (RGB: 96, 109, 77)
+Bright    : #d8d7ce  (RGB: 216, 215, 206)
+Neutral   : #4a5c3d  (RGB: 74, 92, 61)

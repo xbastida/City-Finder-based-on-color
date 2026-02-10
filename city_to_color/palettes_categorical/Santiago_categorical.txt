@@ -1,0 +1,7 @@
+Palette for Santiago
+==============================
+Warm      : #695f4c  (RGB: 105, 95, 76)
+Cool      : #666555  (RGB: 102, 101, 85)
+Nature    : #484f3f  (RGB: 72, 79, 63)
+Bright    : #dfdac9  (RGB: 223, 218, 201)
+Neutral   : #5f6152  (RGB: 95, 97, 82)

@@ -1,0 +1,7 @@
+Palette for London
+==============================
+Warm      : #827763  (RGB: 130, 119, 99)
+Cool      : #20282b  (RGB: 32, 40, 43)
+Nature    : #3d4a39  (RGB: 61, 74, 57)
+Bright    : #eef0ea  (RGB: 238, 240, 234)
+Neutral   : #4c5549  (RGB: 76, 85, 73)

@@ -1,0 +1,7 @@
+Palette for Guadalajara
+==============================
+Warm      : #887d65  (RGB: 136, 125, 101)
+Cool      : #8b8871  (RGB: 139, 136, 113)
+Nature    : #6f755e  (RGB: 111, 117, 94)
+Bright    : #ddddcf  (RGB: 221, 221, 207)
+Neutral   : #8c8d79  (RGB: 140, 141, 121)
